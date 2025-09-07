@@ -1,0 +1,30 @@
+/*
+Theme Name: Paw's Korean Food
+Theme URI: http://localhost/pawskoreanfood
+Author: Fauzil Mahfuz
+Author URI: http://localhost
+Description: Theme custom untuk Paw's Korean Food website.
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: pawskoreanfood
+*/
+
+/* --- Global reset & base style --- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #FFD700; /* kuning */
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0 0 15px 0;
+  font-weight: bold;
+}

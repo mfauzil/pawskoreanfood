@@ -1,0 +1,21 @@
+/* FOOTER */
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #000;   /* hitam */
+  color: #FFD700;     /* kuning */
+}
+
+.footer-title {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #FFD700;
+}
+
+.footer-right p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #fff;
+}
